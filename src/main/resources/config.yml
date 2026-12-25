@@ -1,0 +1,20 @@
+# عدد المخالفات قبل ما التنبيه يوصل للإدارة
+alert-after: 1
+use-bypass-permission: false
+auto-ban:
+  # false = يقفل البان التلقائي (تنبيه بس) / true = يشغله
+  enabled: true
+  after: 40
+  minutes: 1440
+fly:
+  enabled: true
+  max-air-moves: 25
+speed:
+  enabled: true
+  max-blocks-per-second: 9.5
+reach:
+  enabled: true
+  tolerance: 0.3
+autototem:
+  enabled: true
+  min-reaction-ms: 150

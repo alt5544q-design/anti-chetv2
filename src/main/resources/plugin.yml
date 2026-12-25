@@ -1,0 +1,17 @@
+name: AntiHack
+version: '1.2'
+main: me.skysmp.antihack.AntiHackPlugin
+api-version: '1.21'
+commands:
+  ban:
+    permission: antihack.ban
+  unban:
+    permission: antihack.ban
+  antihack:
+    aliases: [antyhak, antihak]
+    permission: antihack.menu
+permissions:
+  antihack.ban: {default: op}
+  antihack.menu: {default: op}
+  antihack.alerts: {default: op}
+  antihack.bypass: {default: false}
